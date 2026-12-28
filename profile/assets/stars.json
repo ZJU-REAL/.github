@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "label": "Stars",
-  "message": "37.7k",
+  "message": "37.8k",
   "color": "blue",
   "namedLogo": "github",
-  "total": 37741,
-  "org": 11734,
+  "total": 37758,
+  "org": 11747,
   "extra": {
-    "microsoft/JARVIS": 26007
+    "microsoft/JARVIS": 26011
   }
 }
